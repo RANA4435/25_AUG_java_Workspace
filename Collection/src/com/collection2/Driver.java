@@ -16,6 +16,10 @@ public class Driver {
 		cities.add("Bengal");
 		cities.add("Andhra");
 
+		cities.ensureCapacity(100);// to increase the the size of (Capacity)
+		cities.trimToSize();// to match the capacity we use trimTosize() like we have box of 100 elements
+							// and few are filled and the rest are blank in that case we use trimToSize
+
 		// cities.remove(3);//O(n)
 		// cities.add(2, "Barhi");//O(n)
 		// cities.add(8, "Barhi");//O(1)
@@ -24,7 +28,7 @@ public class Driver {
 		// method will add the elements without roving it but set() method will remove
 		// the existing one and set the new value at the place
 
-		System.out.println("The Cities Will become empty:" + cities);
+		System.out.println("The Cities Will :" + cities);
 	}
 
 }
