@@ -11,6 +11,8 @@ public class Driver {
 		String city1 = "Chennai";// it will have the same hascode() value
 		// and the hascode() belongs to the Object class
 		// Every Object will have the Hascode value
+		
+		System.out.println(city ==city1);
 
 		int hash = city.hashCode();
 		int has1 = city1.hashCode();
