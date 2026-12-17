@@ -17,6 +17,7 @@ public class FailFast {
 			String string = (String) itr.next();
 
 			list.set(1, "Kamdev");
+			list.add("Varshit");
 			//it allows to set or replace the value 
 			System.out.println(string);
 		}
